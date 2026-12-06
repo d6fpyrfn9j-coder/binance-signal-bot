@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:55:53.213765+00:00",
+  "generated_at": "2026-12-06T11:52:35.332597+00:00",
   "days": 30,
   "sample_every_15m": 8,
   "symbols_tested": [
@@ -27,7 +27,7 @@
     "total_return_pct": -6.722851713211948,
     "max_loss_pct": -1.9582270270270314,
     "missed": 13,
-    "protected": 2038
+    "protected": 2040
   },
   "symbols": {
     "BNBUSDT": {
@@ -37,7 +37,7 @@
       "losses": 2,
       "win_rate": 0.0,
       "missed": 0,
-      "protected": 113,
+      "protected": 114,
       "note": "koruma baskın, temkinli 🔴"
     },
     "BTCUSDT": {
@@ -47,7 +47,7 @@
       "losses": 0,
       "win_rate": 0.0,
       "missed": 1,
-      "protected": 257,
+      "protected": 258,
       "note": "koruma baskın, temkinli 🔴"
     },
     "ETHUSDT": {
@@ -57,7 +57,7 @@
       "losses": 0,
       "win_rate": 0.0,
       "missed": 1,
-      "protected": 229,
+      "protected": 230,
       "note": "koruma baskın, temkinli 🔴"
     },
     "FETUSDT": {
@@ -67,7 +67,7 @@
       "losses": 0,
       "win_rate": 0.0,
       "missed": 1,
-      "protected": 241,
+      "protected": 243,
       "note": "koruma baskın, temkinli 🔴"
     },
     "LINKUSDT": {
@@ -87,7 +87,7 @@
       "losses": 0,
       "win_rate": 0.0,
       "missed": 3,
-      "protected": 244,
+      "protected": 243,
       "note": "Fırsat radarı 🟡"
     },
     "ONDOUSDT": {
@@ -97,7 +97,7 @@
       "losses": 0,
       "win_rate": 0.0,
       "missed": 2,
-      "protected": 204,
+      "protected": 202,
       "note": "koruma baskın, temkinli 🔴"
     },
     "SOLUSDT": {
@@ -107,7 +107,7 @@
       "losses": 0,
       "win_rate": 0.0,
       "missed": 2,
-      "protected": 234,
+      "protected": 237,
       "note": "koruma baskın, temkinli 🔴"
     },
     "SUIUSDT": {
@@ -127,7 +127,7 @@
       "losses": 0,
       "win_rate": 0.0,
       "missed": 1,
-      "protected": 164,
+      "protected": 161,
       "note": "koruma baskın, temkinli 🔴"
     }
   }
