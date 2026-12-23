@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:11:15.855400+00:00",
+  "generated_at": "2026-12-23T09:57:23.826531+00:00",
   "days": 30,
   "sample_every_15m": 8,
   "symbols_tested": [
@@ -15,50 +15,50 @@
     "FETUSDT"
   ],
   "optimized": {
-    "min_entry_confidence": 65,
-    "min_entry_rr": 2.0
+    "min_entry_confidence": 75,
+    "min_entry_rr": 3.0
   },
   "metrics": {
-    "trades": 8,
+    "trades": 10,
     "wins": 0,
-    "losses": 2,
+    "losses": 5,
     "win_rate": 0.0,
-    "avg_return_pct": 0.1542493525810896,
-    "total_return_pct": 0.9254961154865375,
-    "max_loss_pct": -1.0920700235895051,
-    "missed": 20,
-    "protected": 2009
+    "avg_return_pct": -0.8046945134206055,
+    "total_return_pct": -8.046945134206055,
+    "max_loss_pct": -2.043094063044178,
+    "missed": 24,
+    "protected": 2079
   },
   "symbols": {
     "BNBUSDT": {
+      "confidence_adjustment": -4,
+      "trades": 3,
+      "wins": 0,
+      "losses": 2,
+      "win_rate": 0.0,
+      "missed": 1,
+      "protected": 115,
+      "note": "koruma baskın, temkinli 🔴"
+    },
+    "BTCUSDT": {
       "confidence_adjustment": -4,
       "trades": 2,
       "wins": 0,
       "losses": 1,
       "win_rate": 0.0,
-      "missed": 0,
-      "protected": 103,
-      "note": "koruma baskın, temkinli 🔴"
-    },
-    "BTCUSDT": {
-      "confidence_adjustment": -4,
-      "trades": 3,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": 0.0,
-      "missed": 0,
-      "protected": 264,
+      "missed": 2,
+      "protected": 271,
       "note": "koruma baskın, temkinli 🔴"
     },
     "ETHUSDT": {
-      "confidence_adjustment": 6,
-      "trades": 1,
+      "confidence_adjustment": -4,
+      "trades": 0,
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0,
-      "missed": 3,
-      "protected": 236,
-      "note": "Fırsat radarı 🟡"
+      "missed": 2,
+      "protected": 245,
+      "note": "koruma baskın, temkinli 🔴"
     },
     "FETUSDT": {
       "confidence_adjustment": 6,
@@ -66,19 +66,19 @@
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0,
-      "missed": 4,
-      "protected": 255,
+      "missed": 3,
+      "protected": 257,
       "note": "Fırsat radarı 🟡"
     },
     "LINKUSDT": {
-      "confidence_adjustment": -4,
-      "trades": 0,
+      "confidence_adjustment": 6,
+      "trades": 2,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "win_rate": 0.0,
-      "missed": 2,
-      "protected": 165,
-      "note": "koruma baskın, temkinli 🔴"
+      "missed": 4,
+      "protected": 164,
+      "note": "Fırsat radarı 🟡"
     },
     "NEARUSDT": {
       "confidence_adjustment": 6,
@@ -86,29 +86,29 @@
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0,
-      "missed": 3,
-      "protected": 241,
+      "missed": 4,
+      "protected": 252,
       "note": "Fırsat radarı 🟡"
     },
     "ONDOUSDT": {
-      "confidence_adjustment": 6,
+      "confidence_adjustment": -4,
       "trades": 0,
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0,
-      "missed": 4,
-      "protected": 206,
-      "note": "Fırsat radarı 🟡"
+      "missed": 2,
+      "protected": 216,
+      "note": "koruma baskın, temkinli 🔴"
     },
     "SOLUSDT": {
-      "confidence_adjustment": -4,
-      "trades": 1,
+      "confidence_adjustment": 6,
+      "trades": 2,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "win_rate": 0.0,
-      "missed": 2,
-      "protected": 231,
-      "note": "koruma baskın, temkinli 🔴"
+      "missed": 4,
+      "protected": 237,
+      "note": "Fırsat radarı 🟡"
     },
     "SUIUSDT": {
       "confidence_adjustment": -4,
@@ -116,18 +116,18 @@
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0,
-      "missed": 0,
-      "protected": 169,
+      "missed": 1,
+      "protected": 178,
       "note": "koruma baskın, temkinli 🔴"
     },
     "XRPUSDT": {
       "confidence_adjustment": -4,
       "trades": 1,
       "wins": 0,
-      "losses": 1,
+      "losses": 0,
       "win_rate": 0.0,
-      "missed": 2,
-      "protected": 139,
+      "missed": 1,
+      "protected": 144,
       "note": "koruma baskın, temkinli 🔴"
     }
   }
