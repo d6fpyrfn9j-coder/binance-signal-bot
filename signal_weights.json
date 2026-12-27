@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:56:46.715093+00:00",
+  "generated_at": "2026-12-27T10:15:13.587742+00:00",
   "days": 30,
   "sample_every_15m": 8,
   "symbols_tested": [
@@ -15,99 +15,99 @@
     "FETUSDT"
   ],
   "optimized": {
-    "min_entry_confidence": 75,
-    "min_entry_rr": 3.0
+    "min_entry_confidence": 55,
+    "min_entry_rr": 1.5
   },
   "metrics": {
-    "trades": 12,
+    "trades": 22,
     "wins": 0,
-    "losses": 6,
+    "losses": 2,
     "win_rate": 0.0,
-    "avg_return_pct": -0.4800584343330323,
-    "total_return_pct": -5.760701211996388,
-    "max_loss_pct": -2.043094063044178,
-    "missed": 17,
-    "protected": 2011
+    "avg_return_pct": -0.02158616585803304,
+    "total_return_pct": -0.28062015615442953,
+    "max_loss_pct": -2.000000000000004,
+    "missed": 20,
+    "protected": 1997
   },
   "symbols": {
     "BNBUSDT": {
       "confidence_adjustment": -4,
-      "trades": 3,
+      "trades": 6,
       "wins": 0,
-      "losses": 2,
+      "losses": 1,
       "win_rate": 0.0,
       "missed": 1,
-      "protected": 107,
+      "protected": 109,
       "note": "koruma baskın, temkinli 🔴"
     },
     "BTCUSDT": {
-      "confidence_adjustment": 6,
-      "trades": 1,
+      "confidence_adjustment": -4,
+      "trades": 4,
       "wins": 0,
-      "losses": 1,
+      "losses": 0,
       "win_rate": 0.0,
-      "missed": 3,
-      "protected": 261,
-      "note": "Fırsat radarı 🟡"
+      "missed": 2,
+      "protected": 249,
+      "note": "koruma baskın, temkinli 🔴"
     },
     "ETHUSDT": {
       "confidence_adjustment": -4,
-      "trades": 0,
+      "trades": 1,
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0,
-      "missed": 1,
-      "protected": 235,
+      "missed": 2,
+      "protected": 223,
       "note": "koruma baskın, temkinli 🔴"
     },
     "FETUSDT": {
-      "confidence_adjustment": -4,
-      "trades": 0,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": 0.0,
-      "missed": 2,
-      "protected": 248,
-      "note": "koruma baskın, temkinli 🔴"
-    },
-    "LINKUSDT": {
-      "confidence_adjustment": -4,
-      "trades": 2,
-      "wins": 0,
-      "losses": 1,
-      "win_rate": 0.0,
-      "missed": 2,
-      "protected": 161,
-      "note": "koruma baskın, temkinli 🔴"
-    },
-    "NEARUSDT": {
       "confidence_adjustment": 6,
       "trades": 1,
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0,
       "missed": 4,
-      "protected": 243,
+      "protected": 249,
       "note": "Fırsat radarı 🟡"
     },
-    "ONDOUSDT": {
+    "LINKUSDT": {
       "confidence_adjustment": -4,
       "trades": 0,
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0,
       "missed": 1,
-      "protected": 212,
+      "protected": 168,
       "note": "koruma baskın, temkinli 🔴"
+    },
+    "NEARUSDT": {
+      "confidence_adjustment": 6,
+      "trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "missed": 6,
+      "protected": 227,
+      "note": "Fırsat radarı 🟡"
+    },
+    "ONDOUSDT": {
+      "confidence_adjustment": 6,
+      "trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "missed": 3,
+      "protected": 220,
+      "note": "Fırsat radarı 🟡"
     },
     "SOLUSDT": {
       "confidence_adjustment": -4,
-      "trades": 2,
+      "trades": 8,
       "wins": 0,
       "losses": 1,
       "win_rate": 0.0,
-      "missed": 2,
-      "protected": 229,
+      "missed": 1,
+      "protected": 231,
       "note": "koruma baskın, temkinli 🔴"
     },
     "SUIUSDT": {
@@ -116,18 +116,18 @@
       "wins": 0,
       "losses": 0,
       "win_rate": 0.0,
-      "missed": 1,
+      "missed": 0,
       "protected": 174,
       "note": "koruma baskın, temkinli 🔴"
     },
     "XRPUSDT": {
       "confidence_adjustment": -4,
-      "trades": 3,
+      "trades": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 0,
       "win_rate": 0.0,
       "missed": 0,
-      "protected": 141,
+      "protected": 147,
       "note": "koruma baskın, temkinli 🔴"
     }
   }
